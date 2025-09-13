@@ -1,0 +1,39 @@
+# .gitignore for ASP.NET Core projects
+
+# Database files
+*.db
+*.mdf
+*.ldf
+
+# Build outputs
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+.nuget/
+
+# VS specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider specific files
+.idea/
+*.sln.iml
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Runtime files
+appsettings.Development.json
+
+# Misc
+*.swp
+*.swo
+*~

@@ -1,0 +1,38 @@
+/* Add padding to form elements */
+input, select, textarea {
+    padding: 8px !important;
+    margin: 4px 0;
+}
+
+/* Specific styling for the filter form */
+form p {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+form p select, 
+form p input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form p input[type="submit"] {
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form p input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Add some spacing to table cells */
+.table td, .table th {
+    padding: 12px 8px;
+}
